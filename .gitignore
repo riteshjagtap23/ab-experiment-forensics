@@ -1,0 +1,22 @@
+# Raw Upworthy Research Archive CSVs (only keep the 500-row test sample CSV)
+data/*.csv
+!data/sample_upworthy_500.csv
+data/raw/
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+data/processed/*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Evidence.dev build & cache
+report/.evidence/
+report/build/
+report/node_modules/
+report/.svelte-kit/

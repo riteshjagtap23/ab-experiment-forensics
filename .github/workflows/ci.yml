@@ -1,0 +1,38 @@
+name: CI — Statistical Forensics & Pipeline Tests
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+    branches: ["main", "master"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ab-experiment-forensics
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run statistical & pipeline pytest suite
+        run: pytest -v
+
+      - name: Run end-to-end smoke pipeline on 500-row sample CSV
+        run: |
+          python -m src.pipeline \
+            --input data/sample_upworthy_500.csv \
+            --db /tmp/ci_forensics.duckdb \
+            --parquet-dir /tmp/ci_parquet

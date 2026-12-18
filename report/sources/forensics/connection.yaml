@@ -1,0 +1,5 @@
+# Evidence.dev local DuckDB source pointing to the pipeline output
+name: forensics
+type: duckdb
+options:
+  filename: ../../../data/processed/forensics.duckdb
