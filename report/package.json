@@ -5,6 +5,7 @@
   "scripts": {
     "build": "evidence build",
     "build:strict": "evidence build:strict",
+    "build:vercel": "node scripts/ensure-db.mjs && evidence sources && evidence build",
     "dev": "evidence dev --open /",
     "test": "evidence build",
     "sources": "evidence sources",

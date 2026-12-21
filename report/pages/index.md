@@ -2,6 +2,10 @@
 title: A/B Experiment Forensics — Executive Audit Overview
 ---
 
+<Alert status="info">
+  **Live Sample Dataset:** This deployed interactive report is built from the repository's committed 500-row CI sample (`data/sample_upworthy_500.csv`, 107 valid tests). Full 32,487-test Upworthy Research Archive figures are referenced in the audit narrative below.
+</Alert>
+
 <Alert status="negative">
   **Core Audit Finding:** Across **32,471 valid multi-arm headline experiments** in the Upworthy Research Archive, **5,005 tests (15.4%) fail Sample Ratio Mismatch (p_SRM below 0.001)**. Without pre-inference SRM gating, **3,254 naive "statistically significant" winners (15.0% of 21,676 raw winners)** would have been shipped from broken traffic randomization.
 </Alert>

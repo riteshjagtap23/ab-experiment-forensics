@@ -20,7 +20,7 @@ ORDER BY metric_order
     <Column id=description title="Rule / Description"/>
 </DataTable>
 
-### Excluded Degenerate Experiments (16 Dropped Tests)
+### Excluded Degenerate Experiments (Full Archive: 16 Dropped Tests)
 
 ```sql dropped_log
 SELECT

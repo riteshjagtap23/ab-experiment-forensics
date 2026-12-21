@@ -25,7 +25,7 @@ Every experiment below achieved a naive two-proportion z-test result of **`p < 0
     min=0
     max=90
     step=5
-    defaultValue=10
+    defaultValue=0
 />
 
 <TextInput
